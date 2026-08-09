@@ -1,0 +1,131 @@
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+= RESTART: D:\Summer Semester Advanced Python\Homework 12\HW12 Exercise 17.1.py
+1. Authors' Last Names (Descending)
+-----------------------------------
+Wald
+Quirk
+Deitel
+Deitel
+Deitel
+
+2. Book Titles (Ascending)
+--------------------------
+Android 6 for Programmers
+Android How to Program
+C How to Program
+C++ How to Program
+Internet & WWW How to Program
+Intro to Python for CS and DS
+Java How to Program
+Visual Basic 2012 How to Program
+Visual C# How to Program
+Visual C++ How to Program
+
+3. Books by Deitel
+------------------
+Title: Android 6 for Programmers
+Copyright: 2016
+ISBN: 0134289366
+
+Title: Android 6 for Programmers
+Copyright: 2016
+ISBN: 0134289366
+
+Title: Android How to Program
+Copyright: 2017
+ISBN: 0134444302
+
+Title: Android How to Program
+Copyright: 2017
+ISBN: 0134444302
+
+Title: C How to Program
+Copyright: 2016
+ISBN: 0133976890
+
+Title: C How to Program
+Copyright: 2016
+ISBN: 0133976890
+
+Title: C++ How to Program
+Copyright: 2017
+ISBN: 0134448235
+
+Title: C++ How to Program
+Copyright: 2017
+ISBN: 0134448235
+
+Title: Internet & WWW How to Program
+Copyright: 2012
+ISBN: 0132151006
+
+Title: Internet & WWW How to Program
+Copyright: 2012
+ISBN: 0132151006
+
+Title: Internet & WWW How to Program
+Copyright: 2012
+ISBN: 0132151006
+
+Title: Intro to Python for CS and DS
+Copyright: 2020
+ISBN: 0135404673
+
+Title: Intro to Python for CS and DS
+Copyright: 2020
+ISBN: 0135404673
+
+Title: Java How to Program
+Copyright: 2018
+ISBN: 0134743350
+
+Title: Java How to Program
+Copyright: 2018
+ISBN: 0134743350
+
+Title: Visual Basic 2012 How to Program
+Copyright: 2014
+ISBN: 0133406954
+
+Title: Visual Basic 2012 How to Program
+Copyright: 2014
+ISBN: 0133406954
+
+Title: Visual Basic 2012 How to Program
+Copyright: 2014
+ISBN: 0133406954
+
+Title: Visual C# How to Program
+Copyright: 2017
+ISBN: 0134601548
+
+Title: Visual C# How to Program
+Copyright: 2017
+ISBN: 0134601548
+
+Title: Visual C++ How to Program
+Copyright: 2008
+ISBN: 0136151574
+
+Title: Visual C++ How to Program
+Copyright: 2008
+ISBN: 0136151574
+
+4. Inserting New Author
+-----------------------
+New author inserted: Kevin Lehr
+
+5. Inserting New Title
+----------------------
+New title inserted: ough
+
+Verification
+------------
+Author: Kevin Lehr
+Title: ough
+Copyright: 2026
+ISBN: 0123483739
+
+Database connection closed.
